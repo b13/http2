@@ -42,10 +42,6 @@ libraries.
 * Use proper DTOs instead of arrays.
 
 
-## Credits
-
-* [Benni Mack][link-author]
-
 ## License
 
 As this is a PHP project, extending TYPO3, all code is licensed as GPL v2+.
@@ -55,6 +51,12 @@ As this is a PHP project, extending TYPO3, all code is licensed as GPL v2+.
 [link-packagist]: https://packagist.org/packages/b13/http2
 [link-travis]: https://travis-ci.org/b13/http2
 
-## Sharing our expertise
+## Credits
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure long-term performance, reliability, and results in all our code.
+HTTP/2 Pre-Fetch was created by Benni Mack and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=http2), Stuttgart, Germany.
+
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=http2)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
