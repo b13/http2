@@ -13,7 +13,12 @@
 		"typo3/testing-framework": "^9.1",
 		"typo3/coding-standards": "^0.8.0"
 	},
-	"homepage": "https://b13.com",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=http2",
+	"support": {
+		"docs": "https://github.com/b13/http2#readme",
+		"source": "https://github.com/b13/http2",
+		"issues": "https://github.com/b13/http2/issues"
+	},
 	"license": ["GPL-2.0-or-later"],
 	"authors": [{
 		"name": "Benni Mack",
@@ -23,7 +28,7 @@
 	"extra": {
 		"typo3/cms": {
 			"extension-key": "http2",
-			"version": "4.1.0",
+			"version": "4.1.1",
 			"Package": {
 				"providesPackages": {}
 			}
